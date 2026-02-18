@@ -11,5 +11,5 @@ services:
     ports:
       - "6543:5432"
     volumes:
-      - /Users/itaylotan/git/useful-scripts/interviews_sql_editor/postgres-docker-compose/postgresql_data:/var/lib/postgresql/data
+      - ./postgresql_data:/var/lib/postgresql/data
     restart: unless-stopped
