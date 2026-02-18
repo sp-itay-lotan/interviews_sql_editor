@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:latest
+    container_name: my_postgres
+    environment:
+      POSTGRES_USER: user1
+      POSTGRES_PASSWORD: pass1
+      POSTGRES_DB: interview_db
+    ports:
+      - "6543:5432"
+    volumes:
+      - /Users/itaylotan/git/useful-scripts/interviews_sql_editor/postgres-docker-compose/postgresql_data:/var/lib/postgresql/data
+    restart: unless-stopped

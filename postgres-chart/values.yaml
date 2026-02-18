@@ -1,0 +1,25 @@
+# values.yaml
+postgresConfig:
+  username: user1
+  password: pass1
+  database: interview_db
+
+image:
+  repository: postgres
+  tag: 13.3
+  pullPolicy: IfNotPresent
+
+service:
+  type: LoadBalancer
+  port: 2345
+
+persistence:
+  hostPath: /Users/itaylotan/git/useful-scripts/interviews_sql_editor/postgres-data/
+
+resources:
+  limits:
+    cpu: 1
+    memory: 1Gi
+  requests:
+    cpu: 500m
+    memory: 512Mi

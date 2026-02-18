@@ -1,0 +1,6 @@
+postgres-data/
+client_and_server/node_modules
+client_and_server/client/node_modules/
+client_and_server/client/build
+postgres-docker-compose/postgresql_data/
+.idea/
